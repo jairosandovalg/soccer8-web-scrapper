@@ -6,9 +6,8 @@ from playwright.sync_api import sync_playwright
 from bs4 import BeautifulSoup
 
 # --- CONFIGURACIÓN DE TELEGRAM ---
-TELEGRAM_TOKEN = "TU_BOT_TOKEN_AQUI"
-CHAT_ID = "TU_CHAT_ID_AQUI"
-
+TELEGRAM_TOKEN = "8923959866:AAES1dc4LAsedUKUsGR4p5D1SkaMt7nKyes"
+CHAT_ID = "7272170952"
 def enviar_alerta_telegram(mensaje):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     payload = {
